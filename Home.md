@@ -1,0 +1,3 @@
+Welcome to the resolveSudoku wiki!
+
+Now, its just a script. I'll be improving it for create the first sudoku interactively, with user interface...
